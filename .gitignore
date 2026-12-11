@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+.vercel
+.next
+out/
+coverage/
+.nyc_output/
